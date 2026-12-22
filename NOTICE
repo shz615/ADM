@@ -1,0 +1,17 @@
+This repository contains the ADM implementation for image recognition.
+
+CLIP is installed separately from https://github.com/openai/CLIP and retains
+its MIT license. The original CLIP source is not bundled in this repository.
+
+Data preparation and augmentation follow the PTA image-recognition pipeline:
+https://github.com/hzhxmu/PTA
+
+dma/augmix_ops.py contains the nine AugMix operators used by that pipeline.
+The original operators are Copyright 2019 Google LLC and are distributed
+under the Apache License, Version 2.0 (licenses/Apache-2.0.txt). This copy
+omits unused operators and retains the original copyright notice.
+
+The evaluation uses CuPL descriptions from the following sources.
+CuPL resources: https://github.com/sarahpratt/CuPL
+BCA prompt resources: https://github.com/buerzlh/BCA/tree/main/gpt3_prompts
+Images are not redistributed. Dataset terms remain those of their providers.

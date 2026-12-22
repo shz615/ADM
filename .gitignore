@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+weights/
+results/
+*.download
+STOP
+STOP_AFTER_CURRENT_TASK
+.DS_Store
